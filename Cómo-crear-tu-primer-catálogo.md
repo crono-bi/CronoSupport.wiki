@@ -15,4 +15,9 @@ Es sencillo crear un catálogo siguiendo estos pasos:
 3. Crear la objetos de negocio
 4. Validar el funcionamiento del catálogo
 
+### Crear la conexión
+
+...
+
+### Crear los diagramas 
 
