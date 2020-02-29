@@ -1,5 +1,3 @@
-# Cómo crear tu primer catálogo
-
 ## Introducción
 
 El catálogo es la capa semántica del entorno Business Intelligence. 
