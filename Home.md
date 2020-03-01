@@ -1,1 +1,28 @@
-Welcome to the Crono Support wiki!
+Estas páginas incluyen una serie de artículos sobre el funcionamiento de las distintas aplicaciones de Crono.
+
+
+
+## Crono Metadata
+
+- Introducción a Crono Metadata
+
+- [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catalogo.md)
+
+- Uso de tablas agregadas
+- Configurar permisos
+- Opciones avanzadas de Crono Metadata
+
+## Crono Analysis
+
+- Introducción a Crono Analysis
+- Cómo crear tu primer informe
+
+- Uso de filtros en Crono Analysis
+- Columnas calculadas
+
+- Opciones avanzadas de Crono Analysis
+
+## Crono ETL
+
+- Introducción a Crono ETL
+- Documentación de la sintaxis Crono SQL
