@@ -1,8 +1,4 @@
-## Introducción
 
-El catálogo es la capa semántica del entorno Business Intelligence. 
-
-...
 
 ## Crear un catálogo
 
@@ -46,5 +42,6 @@ Para crear un diagrama siga los siguientes pasos:
 3. Aparecerá el formulario de "Configurar relación" y deberá seleccionar los campos que definen la relación entre los dos campos. También debe especificar el tipo de relación (**INNER JOIN** o **LEFT JOIN**) 
 4. Del mismo modo, repita los pasos 2 y 3 para cada una de las tablas que forman el diagrama.
 
-En el artículo [cómo crear un diagrama](cómo-crear-un-diagrama.md) se muestra ese proceso paso a paso con imágenes explicativas.
 
+
+En el artículo sobre [cómo crear un diagrama](Cómo-crear-un-diagrama) se muestra paso a paso con imágenes explicativas.

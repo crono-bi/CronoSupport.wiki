@@ -6,7 +6,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 
 - Introducción a Crono Metadata
 
-- [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catalogo.md)
+- [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catalogo)
 
 - Uso de tablas agregadas
 - Configurar permisos
