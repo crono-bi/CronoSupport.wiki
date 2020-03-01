@@ -17,7 +17,7 @@ Es sencillo crear un catálogo siguiendo estos pasos:
 
 Al hacer clic en "Crear nuevo catálogo" aparece el formulario de "Configurar conexión"
 
-<img src="images/configurar-conexion" alt="image-20200301020700239" style="zoom: 80%;" />
+![Configurar conexión](images/configurar-conexion.png)
 
 
 
@@ -27,9 +27,22 @@ También puedes configurar una conexión a cualquier otra base de datos desde el
 
 Una vez completado el formulario pulsa el  botón "Verificar conexión" para confirmar que todos los datos con correctos.
 
-![image-20200301021220443](images/conexion-correcta)
+![Conexión correcta](images/conexion-correcta.png)
 
 
 
 ### Crear los diagramas 
+
+Los diagramas -o copos de nieve- son una pieza fundamental del catálogo. **Crono** generará las consultas SQL a la base de datos en función de los diagramas definidos.
+
+Cada diagrama esta formado por una tabla central -o tablas de hechos- y un conjunto de dimensiones. Las tablas están conectadas entre sí a través de las **relaciones**. 
+
+Se debe crear un diagrama para cada _tabla de hechos_ del modelo.  
+
+Para crear un diagrama siga los siguientes pasos:
+
+1. Pulse el botón "Nuevo copo de nieve" y seleccione la tabla de hechos.
+2. Arrastre una tabla de dimensión desde la vista "Base de datos" encima de la tabla de hechos.
+3. Aparecerá el formulario de "Configurar relación" y deberá seleccionar los campos que definen la relación entre los dos campos. También debe especificar el tipo de relación (**INNER JOIN** o **LEFT JOIN**) 
+4. Del mismo modo, repita los pasos 2 y 3 para cada una de las tablas que forman el diagrama.
 
