@@ -5,9 +5,10 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 ## Crono Metadata
 
 - Introducción a Crono Metadata
-
 - [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catálogo)
-
+  - [Crear un diagrama](Cómo-crear-un-diagrama)
+  - Listas de valores
+  - Campos calculados
 - Uso de tablas agregadas
 - Configurar permisos
 - Opciones avanzadas de Crono Metadata
