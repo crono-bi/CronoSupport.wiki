@@ -19,3 +19,8 @@ Al ser simples expresiones SQL, se puede utilizar cualquier fórmula que reconoz
 ![image-20200302211044646](images/calculos08.png)
 
 En la definición de los filtros se puede utilizar cualquier expresión **Crono SQL** válida. En el ejemplo anterior se han utilizado las funciones `year`y `getdate`. También se hace referencia a la dimensión `Año`definida en el catálogo.  
+
+### Artículos relacionados
+
+- [Campos calculados](Campos-calculados)
+
