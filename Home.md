@@ -8,7 +8,8 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catálogo)
   - [Crear un diagrama](Cómo-crear-un-diagrama)
   - [Listas de valores](Listas-de-valores)
-  - Campos calculados
+  - [Campos calculados](Campos-calculados)
+  - Filtros predefinidos
 - Uso de tablas agregadas
 - Configurar permisos
 - Opciones avanzadas de Crono Metadata

@@ -83,27 +83,29 @@
       [BUSINESS ITEM] (Name='Zona', Definition=EXPRESSION (LB_TIENDAS.ZONA), Guid='jTjcKDjU', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Población', Definition=EXPRESSION (LB_TIENDAS.POBLACION), Guid='cjCiXQFX', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Tienda', Definition=EXPRESSION (LB_TIENDAS.NOMBRE), Guid='jkhFcgGq', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
-      [BUSINESS ITEM] (Name='Responsable comercial', Definition=EXPRESSION (LB_TIENDAS.RESPONSABLE), Guid='kqfuJAuD', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=())
+      [BUSINESS ITEM] (Name='Responsable comercial', Definition=EXPRESSION (upper(LB_TIENDAS.RESPONSABLE)), Guid='kqfuJAuD', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=())
     )),
     [BUSINESS ITEM] (Name='Libros', Guid='QdsWtMVI', AggregationFunction='Default', Items=(
       [BUSINESS ITEM] (Name='Editorial', Definition=EXPRESSION (LB_LIBROS.EDITORIAL), Guid='AxqmeUEs', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Autores', Definition=EXPRESSION (LB_LIBROS.AUTORES), Guid='uQClpflQ', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Año publicación', Definition=EXPRESSION (LB_LIBROS.ANYO), Guid='SyCUJTUZ', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=()),
       [BUSINESS ITEM] (Name='Tapa', Definition=EXPRESSION (LB_LIBROS.TAPA), Guid='fiiGiyFI', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
-      [BUSINESS ITEM] (Name='Libro', Definition=EXPRESSION (LB_LIBROS.TITULO), Guid='aYxFckrp', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=())
+      [BUSINESS ITEM] (Name='Libro', Definition=EXPRESSION (LB_LIBROS.TITULO), Guid='aYxFckrp', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
+      [BUSINESS ITEM] (Name='Pvp', Definition=EXPRESSION (LB_LIBROS.PVP), Guid='MYxWOCEc', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=())
     )),
     [BUSINESS ITEM] (Name='Tiempo', Guid='ufNEIwFB', AggregationFunction='Default', Items=(
-      [BUSINESS ITEM] (Name='Año', Definition=EXPRESSION (LB_TIEMPO.ANYO), Guid='SHqChGNi', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
-      [BUSINESS ITEM] (Name='Trimestre', Definition=EXPRESSION (LB_TIEMPO.TRIMESTRE), Guid='CyKmIgue', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
-      [BUSINESS ITEM] (Name='Mes', Definition=EXPRESSION (LB_TIEMPO.NOMBRE_MES), Guid='WlbbEOhF', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=(
-        [BUSINESS ITEM] (Name='Número Mes', Definition=EXPRESSION (LB_TIEMPO.MES), Guid='scmdLaaz', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=())
+      [BUSINESS ITEM] (Name='Año', Definition=EXPRESSION (LB_MESES.ANYO), Guid='SHqChGNi', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
+      [BUSINESS ITEM] (Name='Trimestre', Definition=EXPRESSION (LB_MESES.TRIMESTRE), Guid='CyKmIgue', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
+      [BUSINESS ITEM] (Name='Mes', Definition=EXPRESSION (LB_MESES.NOMBRE_MES), Guid='WlbbEOhF', LovEnabled=YES, LovOrderBy=EXPRESSION (LB_MESES.MES), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=(
+        [BUSINESS ITEM] (Name='Número Mes', Definition=EXPRESSION (LB_MESES.MES), Guid='scmdLaaz', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=())
       )),
       [BUSINESS ITEM] (Name='Semana', Definition=EXPRESSION (LB_TIEMPO.SEMANA), Guid='rEbjMsTP', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
       [BUSINESS ITEM] (Name='Fecha', Definition=EXPRESSION (LB_TIEMPO.FECHA), Guid='WDfhWFIb', LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.DateTime', Items=())
     )),
     [BUSINESS ITEM] (Name='Ventas', Guid='reyzlxtf', AggregationFunction='Default', Items=(
-      [BUSINESS ITEM] (Name='Importe €', Format='C2', Definition=EXPRESSION (sum(LB_VENTAS.PVP*LB_VENTAS.UNIDADES)), Guid='IIOVUkSQ', AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=()),
-      [BUSINESS ITEM] (Name='Unidades vendidas', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES)), Guid='nffLZeKW', AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=())
+      [BUSINESS ITEM] (Name='Importe €', Format='C2', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES*LB_VENTAS.PVP)), Guid='IIOVUkSQ', AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=()),
+      [BUSINESS ITEM] (Name='Unidades vendidas', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES)), Guid='nffLZeKW', AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
+      [BUSINESS ITEM] (Name='Precio medio €', Format='C2', Definition=EXPRESSION (divide([Importe €|IIOVUkSQ],[Unidades vendidas|nffLZeKW])), Guid='NvtXgKVk', AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=())
     ))
   ),
   TableFilter='*',
