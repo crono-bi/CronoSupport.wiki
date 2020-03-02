@@ -38,7 +38,7 @@ Desde la **vista tabla** podemos ver los datos devueltos por la base de datos:
 
 ### Probar catálogo desde Crono Analysis
 
-Además de verificar el catálogo desde **Crono Metadata**, podemos probarlo ya también desde **Crono Análisis**. Para ello, los pasos a seguir son:
+Además de verificar el catálogo desde **Crono Metadata**, podemos probarlo también desde **Crono Analysis**. Para ello, los pasos a seguir son:
 
 - Desde **Crono Metadata** guardamos el catálogo en una ubicación conocida (se generará un archivo con la extensión *.metadata*)
 
@@ -56,9 +56,9 @@ Para probar el correcto funcionamiento del catálogo arrastraremos "Tienda" y "U
 
 ![image-20200302170643441](images/catalogo13.png)
 
-Ahora podemos crear más consulta, o nuevas hojas, gráficos, o cualquier otra funcionalidad de **Crono Analysis**.
+Ahora podemos crear más consultas, o nuevas hojas, gráficos, o cualquier otra funcionalidad de **Crono Analysis**.
 
-Si modificamos el catálogo desde **Crono Metadata** tendremos que hacer clic en **"Actualizar informe" ** para que se reflejen los cambios.
+Si modificamos el catálogo desde **Crono Metadata** tendremos que hacer clic en **Actualizar informe** para que se reflejen los cambios.
 
 ![image-20200302171056289](images/catalogo14.png)
 
