@@ -32,7 +32,25 @@ Desde la **vista tabla** podemos ver los datos devueltos por la base de datos:
 
 ### Herramienta de verificación de catálogo
 
+**Crono Metadata** incluye una herramienta para validar la estructura del catálogo.
+
 ![image-20200302212259847](images/catalogo17.png)
+
+
+
+Al hacer clic en el botón **Verificaciones** se abre la siguiente ventana:
+
+
+
+![image-20200302223932860](images/catalogo18.png)
+
+
+
+Además de poder consultar los elementos del catálogo, el panel de verificaciones nos permite verificar:
+
+- **Tablas:** Verifica que la estructura de las tablas coincide con la estructura física de la base de datos. Esto nos permite detectar nuevos campos, claves, o detectar tablas o campos que ya no existen.
+- **Catálogo:** Verifica que los elementos de negocio están bien definidos. Es decir, que no incluyen errores de sintaxis y que todos los campos referenciados existen realmente en el modelo de datos.
+- **Relaciones.** Que la las relaciones entre las tablas no pierden ni duplican registros.
 
 
 
@@ -52,7 +70,7 @@ Al seleccionar el catálogo, se abrirá la ventana principal de Crono Analysis c
 
 ![image-20200302165950154](images/catalogo12.png)
 
-Para probar el correcto funcionamiento del catálogo arrastraremos "Tienda" y "Unidades vendidas" al informe. También arrastraremos el valor "2012" de la lista de valores de año a la zona de filtros.
+A modo de ejemplo, para probar el correcto funcionamiento del catálogo arrastraremos "Tienda" y "Unidades vendidas" al informe. También arrastraremos el valor "2012" de la lista de valores de "Año" a la zona de filtros.
 
 ![image-20200302170643441](images/catalogo13.png)
 

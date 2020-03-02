@@ -38,3 +38,9 @@ Al aceptar el formulario de propiedades de la relación se añadirá la tabla en
  Del mismo modo, tendremos que añadir el resto de dimensiones en este diagrama:
 
 ![image-20200301230107906](images/catalogo5.png)
+
+
+
+#### Artículos relacionados
+
+- [Tablas agregadas](Tablas-agregadas)

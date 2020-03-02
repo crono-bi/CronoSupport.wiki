@@ -11,7 +11,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Listas de valores](Listas-de-valores)
 - [Campos calculados](Campos-calculados)
 - [Filtros predefinidos](Filtros-predefinidos)
-- Uso de tablas agregadas
+- [Uso de tablas agregadas](Tablas-agregadas)
 - Configurar permisos
 - Opciones avanzadas de Crono Metadata
 
