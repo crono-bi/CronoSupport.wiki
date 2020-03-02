@@ -69,9 +69,11 @@ Es importante que los objetos tengan nombres reconocible por el usuario de negoc
 
 
 
-Además del formato de números e importes se debe configurar correctamente la [ordenación de los meses](Listas-de-valores).
+#### Artículos relacionados
 
-
+- Para ordenar correctamente los meses: [Listas de valores](Listas-de-valores) 
+- Para definir indicadores como "Precio medio": [Campos calculados](Campos-calculados)
+- Para definir filtros como "Año actual": [Filtros predefinidos](Filtros-predefinidos) 
 
 ## Validar el funcionamiento del catálogo
 

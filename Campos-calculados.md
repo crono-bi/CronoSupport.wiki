@@ -35,3 +35,11 @@ En este ejemplo, se ha utilizado la función Crono SQL `divide`. Esta función r
 El usuario podrá utilizar todos estos indicadores del mismo modo que utiliza el resto de elementos del catálogo. **Crono** detectará las tablas necesarias y generará la consulta correspondiente.
 
 ![image-20200302184402723](images/calculos05.png)
+
+
+
+### Artículos relacionados
+
+
+
+- [Filtros predefinidos](Filtros-predefinidos)
