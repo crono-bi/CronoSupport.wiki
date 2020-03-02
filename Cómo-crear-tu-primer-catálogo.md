@@ -60,12 +60,18 @@ Los pasos para crear los objetos de negocio son:
 4. También se puede arrastrar una columna desde el _panel de columnas_ a la vista catálogo
 5. Finalmente, puedes crear una carpeta o un objeto de negocio desde el menú contextual de la _vista catálogo_.
 6. Desde el menú contextual puedes **Convertir en indicador** las columnas numéricas como "Ventas", "Unidades", "Cantidad", etc.
-7. Desde el menú contextual puedes abrir las **Propiedades de objeto de negocio** para establecer el formato adecuado y otras propiedades de  cada objeto de negocio.
+7. Desde el menú contextual puedes abrir las **Propiedades de objeto de negocio** para establecer el formato adecuado, las [listas de valores](Listas-de-valores) y otras propiedades de cada objeto de negocio.
 8. Finalmente, puedes organizar los objetos del catálogo mediante _Drag & Drop_.
 
 Es importante que los objetos tengan nombres reconocible por el usuario de negocio. También deben estar correctamente ordenados para facilitar su uso.
 
 ![image-20200302131304907](images/catalogo7.png)
+
+
+
+Además del formato de números e importes se debe configurar correctamente la [ordenación de los meses](Listas-de-valores).
+
+
 
 ## Validar el funcionamiento del catálogo
 
@@ -96,7 +102,8 @@ Además de verificar el catálogo desde **Crono Metadata**, podemos probarlo ya 
 - Desde **Crono Metadata** guardamos el catálogo en una ubicación conocida (se generará un archivo con la extensión *.metadata*)
 - Abrimos Crono Analysis, y hacemos clic en **Archivo**, **Nuevo documento**.
 - Nos aparecerá la ventana **"Seleccionar catálogo"** y seleccionaremos el fichero .metadata desde la **vista "Catálogo local"**.
-- 
+
+  
 
 Al seleccionar el catálogo, se abrirá la ventana principal de Crono Analysis con un informe en blanco.
 

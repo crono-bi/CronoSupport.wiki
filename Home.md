@@ -7,7 +7,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - Introducción a Crono Metadata
 - [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catálogo)
   - [Crear un diagrama](Cómo-crear-un-diagrama)
-  - Listas de valores
+  - [Listas de valores](Listas-de)
   - Campos calculados
 - Uso de tablas agregadas
 - Configurar permisos
