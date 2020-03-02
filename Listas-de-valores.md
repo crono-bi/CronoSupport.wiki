@@ -4,13 +4,13 @@ En **Crono Analysis** las listas de valores se muestran al seleccionar una dimen
 
 
 
-![image-20200302172120282](images\lov0.png)
+![image-20200302172120282](images/lov0.png)
 
 
 
 Desde **Crono Metadata** podemos ver la configuración de la lista de valores desde las propiedades de cada dimensión (el panel de propiedades se abre desde el menú contextual de los elementos del catálogo).
 
-![image-20200302172820981](images\lov1.png)
+![image-20200302172820981](images/lov1.png)
 
 ### Ordenación de los meses
 
@@ -18,13 +18,13 @@ De manera predeterminada, la lista de valores aparece ordenada alfabéticamente.
 
 Para ordenar correctamente los meses se debe especificar el "campo de ordenación":
 
-![image-20200302173308536](images\lov2.png)
+![image-20200302173308536](images/lov2.png)
 
 ### Deshabilitar lista de valores
 
 Es posible deshabilitar la lista de valores de algún elemento. Esto es útil cuando la lista de valores es muy grande (superior a varios millones de registros) o donde la lista no es relevante para el usuario (por ejemplo, una lista de PVP de libros es irrelevante).
 
-![image-20200302174105823](images\lov3.png) 
+![image-20200302174105823](images/lov3.png) 
 
 ### Listas de valores filtradas
 
@@ -34,7 +34,7 @@ Esto es útil para mostrar valores relevantes a los usuarios. Por ejemplo, se pu
 
 Para ello, hemos de establecer un filtro desde el panel de propiedades:
 
-![image-20200302174541300](images\lov4.png)
+![image-20200302174541300](images/lov4.png)
 
 
 
