@@ -13,7 +13,12 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Filtros predefinidos](Filtros-predefinidos)
 - [Uso de tablas agregadas](Tablas-agregadas)
 - Configurar permisos
-- Opciones avanzadas de Crono Metadata
+- Parámetros de catálogo
+- Propiedades de catálogo
+- Propiedades de elemento de negocio
+- Propiedades de tabla
+- Propiedades de relación
+- Propiedades de columna
 
 ## Crono Analysis
 
