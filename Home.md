@@ -17,7 +17,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - Propiedades de catálogo
 - Propiedades de elemento de negocio
 - [Propiedades de tabla](Propiedades-de-tabla)
-- Propiedades de relación
+- [Propiedades de relación](Propiedades-de-relación)
 - Propiedades de columna
 
 ## Crono Analysis

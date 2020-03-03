@@ -44,3 +44,5 @@ Al aceptar el formulario de propiedades de la relación se añadirá la tabla en
 #### Artículos relacionados
 
 - [Tablas agregadas](Tablas-agregadas)
+- [Propiedades de relación](Propiedades-de-relación)
+
