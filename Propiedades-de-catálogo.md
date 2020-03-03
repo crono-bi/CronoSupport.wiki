@@ -12,7 +12,7 @@ La vista general muestra la siguiente información:
 
 
 
-- **Nombre:** Es el nombre del catálogo y coincide siempre con el nombre del archivo. Es el nombre ´que seleccionará el usuario para crear informes a partir de este catálogo.
+- **Nombre:** Es el nombre del catálogo y coincide siempre con el nombre del archivo. Es el nombre que seleccionará el usuario para crear informes a partir de este catálogo.
 - **Dialecto SQL:** Es el dialecto que empleará **Crono** para generar consultas. Es relevante porque no todos los motores de base de datos soportan las mismas funcionalidades ni utilizan los mismos caracteres para "encorcherar" identificadores.
 - **Idioma principal**: Es el idioma en que se definen las dimensiones e indicadores del catálogo. **Crono** utiliza está información para acentuar automáticamente las palabras al arrastrar los campos de la base de datos al catálogo. También es relevante para los "Catálogos multi-idioma" .
 - **Idiomas secundarios**: Ver [Catálogos multi-idioma](Catálogos-multi-idioma)

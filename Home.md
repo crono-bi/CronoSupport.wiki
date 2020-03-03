@@ -14,9 +14,10 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Uso de tablas agregadas](Tablas-agregadas)
 - Parámetros de catálogo
 - Catálogos multi-idioma
+- Dimensiones geográficas
 - Seguridad y permisos de acceso
 - [Propiedades de catálogo](Propiedades-de-catálogo)
-- Propiedades de elemento de negocio
+- [Propiedades de elemento de negocio](Propiedades-de-elemento-de-negocio)
 - [Propiedades de tabla](Propiedades-de-tabla)
 - [Propiedades de relación](Propiedades-de-relación)
 - [Propiedades de columna](Propiedades-de-columna)
