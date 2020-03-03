@@ -16,7 +16,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - Parámetros de catálogo
 - Propiedades de catálogo
 - Propiedades de elemento de negocio
-- Propiedades de tabla
+- [Propiedades de tabla](Propiedades-de-tabla)
 - Propiedades de relación
 - Propiedades de columna
 
@@ -24,13 +24,25 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 
 - Introducción a Crono Analysis
 - Cómo crear tu primer informe
-
 - Uso de filtros en Crono Analysis
 - Columnas calculadas
-
 - Opciones avanzadas de Crono Analysis
 
 ## Crono ETL
 
 - Introducción a Crono ETL
 - Documentación de la sintaxis Crono SQL
+
+## Crono Excel
+
+- Consultas
+- Cargas a la base de datos
+
+
+
+## Herramientas de servidor
+
+- Crono Administrador
+- Crono Server
+- Crono Console
+- Crono Jobs
