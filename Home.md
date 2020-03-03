@@ -12,6 +12,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Campos calculados](Campos-calculados)
 - [Filtros predefinidos](Filtros-predefinidos)
 - [Uso de tablas agregadas](Tablas-agregadas)
+- Catálogos multi-idioma
 - Configurar permisos
 - Parámetros de catálogo
 - Propiedades de catálogo
