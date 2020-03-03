@@ -38,9 +38,9 @@ Esta información también se muestra en el diagrama:
 
 ### Vista "Campos"
 
-![image-20200303105727461](../../../Users/Pablo/AppData/Roaming/Typora/typora-user-images/image-20200303105727461.png) Muestra los campos y relaciones de la tabla.
+ Muestra los campos y las claves externas de la tabla.
 
-![image-20200303105327814](../../../Users/Pablo/AppData/Roaming/Typora/typora-user-images/image-20200303105327814.png)
+![image-20200303105327814](images/propiedades-tabla8.png)
 
 En esta vista, los campos que se utilizan en el catálogo se resaltan con color verde.
 
