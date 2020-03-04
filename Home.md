@@ -28,12 +28,24 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - Cómo crear tu primer informe
 - Uso de filtros en Crono Analysis
 - Columnas calculadas
-- Opciones avanzadas de Crono Analysis
+- Exportación
+- Bloquear informe
+- Modo de propagación
+- Administrador de filtros
+- Tipos de visualización
+- Editor de consultas
+- Propiedades documento
+- Propiedades informe
+- Propiedades hoja
+- Propiedades panel
+- Propiedades columna
 
 ## Crono ETL
 
 - Introducción a Crono ETL
 - Documentación de la sintaxis Crono SQL
+- Crono Console
+- Crono Jobs
 
 ## Crono Excel
 
@@ -42,9 +54,9 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 
 
 
-## Herramientas de servidor
+## Crono Server
 
 - Crono Administrador
 - Crono Server
-- Crono Console
-- Crono Jobs
+
+  
