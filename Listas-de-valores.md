@@ -18,7 +18,11 @@ De manera predeterminada, la lista de valores aparece ordenada alfabéticamente.
 
 Para ordenar correctamente los meses se debe especificar el "campo de ordenación":
 
-![image-20200302173308536](images/lov2.png)
+
+
+
+
+![image-20200302173308536](images/lov.gif)
 
 ### Deshabilitar lista de valores
 

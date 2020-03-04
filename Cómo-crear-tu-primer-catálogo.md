@@ -42,7 +42,7 @@ Para crear un diagrama siga los siguientes pasos:
 3. Aparecerá el formulario de "Configurar relación" y deberá seleccionar los campos que definen la relación entre los dos campos. También debe especificar el tipo de relación (**INNER JOIN** o **LEFT JOIN**) 
 4. Del mismo modo, repita los pasos 2 y 3 para cada una de las tablas que forman el diagrama.
 
-
+![Cómo crear un diagrama](images/diagrama.gif)
 
 En el artículo sobre [cómo crear un diagrama](Cómo-crear-un-diagrama) se muestra paso a paso con imágenes explicativas.
 
@@ -71,7 +71,7 @@ Una vez terminada la primera versión del catálogo, y antes de entregárselo al
 2. Herramientas de verificación
 3. Probar catálogo desde **Crono Analysis**
 
-
+![Probar catálogo](images/probar.gif)
 
 En el artículo ["Validar catálogo"](Validar-catálogo) se muestran estas herramientas con imágenes explicativas.
 

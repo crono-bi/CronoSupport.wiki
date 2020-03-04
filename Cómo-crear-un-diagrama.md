@@ -7,7 +7,7 @@ Para crear un diagrama siga los siguientes pasos:
 3. Aparecerá el formulario de "Configurar relación" y deberá seleccionar los campos que definen la relación entre los dos campos. También debe especificar el tipo de relación (**INNER JOIN** o **LEFT JOIN**) 
 4. Del mismo modo, repita los pasos 2 y 3 para cada una de las tablas que forman el diagrama.
 
-
+![Cómo crear un diagrama](images/diagrama.gif)
 
 Las siguientes imágenes muestran este proceso. En primer lugar hacemos clic en "Nuevo copo de nieve".
 

@@ -16,7 +16,7 @@ Se nos abrirá el **editor de consultas** y podremos comprobar que el catálogo 
 
 Para ello, desde la **vista diseño** podemos arrastrar algunas columnas e incluir algún filtro:
 
-
+![Probar catálogo](images/probar.gif)
 
 ![image-20200302163049724](images/catalogo8.png)
 
