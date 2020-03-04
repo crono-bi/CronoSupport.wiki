@@ -23,7 +23,7 @@ La vista general muestra la siguiente información:
 
 ### Vista "Parámetros"
 
-Ver el artículo sobre [Parámetros](Parámetros)
+Ver el artículo sobre [Parámetros definidos en el catálogo](Parámetros-definidos-en-el-catálogo)
 
 ![image-20200303133230646](images/propiedades-catalogo3.png)
 

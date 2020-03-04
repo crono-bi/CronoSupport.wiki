@@ -1,4 +1,4 @@
-Estas páginas incluyen una serie de artículos sobre el funcionamiento de las distintas aplicaciones de Crono.
+¡Bienvenido a la wiki de Crono!
 
 
 
@@ -13,7 +13,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Filtros predefinidos](Filtros-predefinidos)
 - [Uso de tablas agregadas](Tablas-agregadas)
 - [Validar catálogo](Validar-catálogo)
-- Parámetros de catálogo
+- Parámetros definidos en el catálogo
 - Catálogos multi-idioma
 - [Dimensiones geográficas](Dimensiones-geográficas)
 - Seguridad y permisos de acceso
