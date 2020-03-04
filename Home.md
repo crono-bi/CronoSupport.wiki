@@ -8,11 +8,11 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Cómo crear tu primer catálogo](Cómo-crear-tu-primer-catálogo)
 - [Crear un diagrama](Cómo-crear-un-diagrama)
 - [Crear elementos de negocio](Crear-elementos-de-negocio)
-- [Validar catálogo](Validar-catálogo)
 - [Listas de valores](Listas-de-valores)
 - [Campos calculados](Campos-calculados)
 - [Filtros predefinidos](Filtros-predefinidos)
 - [Uso de tablas agregadas](Tablas-agregadas)
+- [Validar catálogo](Validar-catálogo)
 - Parámetros de catálogo
 - Catálogos multi-idioma
 - Dimensiones geográficas
@@ -28,11 +28,11 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - Introducción a Crono Analysis
 - Cómo crear tu primer informe
 - Uso de filtros en Crono Analysis
+- Administrador de filtros
 - Columnas calculadas
 - Exportación
 - Bloquear informe
 - Modo de propagación
-- Administrador de filtros
 - Tipos de visualización
 - Editor de consultas
 - Propiedades documento

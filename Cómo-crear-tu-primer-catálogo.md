@@ -54,7 +54,7 @@ Se pueden crear fácilmente arrastrando las tablas o los campos a la vista catá
 
 ![image-20200302130450547](images/catalogo6.png)
 
-En el artículo sobre [cómo crear elementos de negocio](Cómo-crear-elementos-de-negocio) se muestra paso a paso con imágenes explicativas.
+En el artículo sobre [cómo crear elementos de negocio](Crear-elementos-de-negocio) se muestra paso a paso con imágenes explicativas.
 
 #### Artículos relacionados
 
