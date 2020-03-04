@@ -66,7 +66,7 @@ Permite configurar la siguiente información:
 
 ### Vista "Idioma"
 
-Vea el artículo sobre "Catálogos multi-idioma".
+Vea el artículo sobre [Catálogos multidioma](Catálogos-multidioma)
 
 
 
