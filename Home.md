@@ -15,7 +15,7 @@ Estas páginas incluyen una serie de artículos sobre el funcionamiento de las d
 - [Validar catálogo](Validar-catálogo)
 - Parámetros de catálogo
 - Catálogos multi-idioma
-- Dimensiones geográficas
+- [Dimensiones geográficas](Dimensiones geográficas)
 - Seguridad y permisos de acceso
 - [Propiedades de catálogo](Propiedades-de-catálogo)
 - [Propiedades de elemento de negocio](Propiedades-de-elemento-de-negocio)

@@ -70,7 +70,7 @@
       [FOREIGN KEY] (Name='FK_LB_VENTAS_LB_TIEMPO', IsNullable=NO, ColumnNames=('FECHA'), ReferencedTableName='dbo.LB_TIEMPO', ReferencedColumnNames=('FECHA'), UpdateRule='NO ACTION', DeleteRule='NO ACTION'),
       [FOREIGN KEY] (Name='FK_LB_VENTAS_LB_TIENDAS', IsNullable=NO, ColumnNames=('ID_TIENDA'), ReferencedTableName='dbo.LB_TIENDAS', ReferencedColumnNames=('ID_TIENDA'), UpdateRule='NO ACTION', DeleteRule='NO ACTION')
     )),
-    [TABLE] (TableAlias='LB_VENTAS_DIARIAS', TableName='dbo.LB_VENTAS_DIARIAS', PkColumns=('FECHA', 'ID_TIENDA'), DetailTableAlias='LB_VENTAS', RowsCount=20406, TableColumns=(
+    [TABLE] (TableAlias='LB_VENTAS_DIARIAS', TableName='dbo.LB_VENTAS_DIARIAS', PkColumns=('FECHA', 'ID_TIENDA'), RowsCount=20406, TableColumns=(
       [TABLE COLUMN] (Name='FECHA', DataType='date', IsNullable=NO),
       [TABLE COLUMN] (Name='ID_TIENDA', DataType='tinyint', IsNullable=NO),
       [TABLE COLUMN] (Name='UNIDADES', DataType='int', IsNullable=YES),
@@ -94,7 +94,7 @@
       [BUSINESS ITEM] (Name='País', Definition=EXPRESSION (LB_TIENDAS.PAIS), Guid='URNwHiod', NameDictionary=DICTIONARY ([es-ES]='País', es='País'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Zona', Definition=EXPRESSION (LB_TIENDAS.ZONA), Guid='jTjcKDjU', NameDictionary=DICTIONARY ([es-ES]='Zona', es='Zona'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Población', Definition=EXPRESSION (LB_TIENDAS.POBLACION), Guid='cjCiXQFX', NameDictionary=DICTIONARY ([es-ES]='Población', es='Población'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
-      [BUSINESS ITEM] (Name='Tienda', Definition=EXPRESSION (LB_TIENDAS.NOMBRE), Guid='jkhFcgGq', NameDictionary=DICTIONARY ([es-ES]='Tienda', es='Tienda'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
+      [BUSINESS ITEM] (Name='Tienda', Definition=EXPRESSION (LB_TIENDAS.NOMBRE), IsGeographyDimension=YES, Guid='jkhFcgGq', NameDictionary=DICTIONARY (es='Tienda', [es-ES]='Tienda'), LovEnabled=YES, GeographyLatitudeField=EXPRESSION (LB_TIENDAS.LATITUD_TIENDA), GeographyLongitudeField=EXPRESSION (LB_TIENDAS.LONGITUD_TIENDA), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Responsable comercial', Definition=EXPRESSION (upper(LB_TIENDAS.RESPONSABLE)), Guid='kqfuJAuD', NameDictionary=DICTIONARY ([es-ES]='Responsable comercial', es='Responsable comercial'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
       [BUSINESS ITEM] (Name='Tiendas españolas', Definition=EXPRESSION (LB_TIENDAS.PAIS='ESPAÑA'), Guid='GqNbFBEA', NameDictionary=DICTIONARY ([es-ES]='Tiendas españolas', es='Tiendas españolas'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=())
     )),
@@ -109,7 +109,7 @@
     [BUSINESS ITEM] (Name='Tiempo', Guid='ufNEIwFB', NameDictionary=DICTIONARY ([es-ES]='Tiempo', es='Tiempo'), AggregationFunction='Default', Items=(
       [BUSINESS ITEM] (Name='Año', Definition=EXPRESSION (LB_MESES.ANYO), Guid='SHqChGNi', NameDictionary=DICTIONARY ([es-ES]='Año', es='Año'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
       [BUSINESS ITEM] (Name='Trimestre', Definition=EXPRESSION (LB_MESES.TRIMESTRE), Guid='CyKmIgue', NameDictionary=DICTIONARY ([es-ES]='Trimestre', es='Trimestre'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=()),
-      [BUSINESS ITEM] (Name='Mes', Definition=EXPRESSION (LB_MESES.NOMBRE_MES), Guid='WlbbEOhF', NameDictionary=DICTIONARY ([es-ES]='Mes', es='Mes'), LovEnabled=YES, LovOrderBy=EXPRESSION (LB_MESES.MES), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=(
+      [BUSINESS ITEM] (Name='Mes', Definition=EXPRESSION (LB_TIEMPO.NOMBRE_MES), Guid='ZMMWoCYR', LovEnabled=YES, LovOrderBy=EXPRESSION (LB_TIEMPO.MES), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.String', Items=(
         [BUSINESS ITEM] (Name='Número Mes', Definition=EXPRESSION (LB_MESES.MES), Guid='scmdLaaz', NameDictionary=DICTIONARY ([es-ES]='Número Mes', es='Número Mes'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=())
       )),
       [BUSINESS ITEM] (Name='Semana', Definition=EXPRESSION (LB_TIEMPO.SEMANA), Guid='rEbjMsTP', NameDictionary=DICTIONARY ([es-ES]='Semana', es='Semana'), LovEnabled=YES, AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
@@ -118,7 +118,7 @@
       [BUSINESS ITEM] (Name='Año 2012', Definition=EXPRESSION (LB_MESES.ANYO=2012), Guid='rUomDtDN', NameDictionary=DICTIONARY ([es-ES]='Año 2012', es='Año 2012'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=())
     )),
     [BUSINESS ITEM] (Name='Ventas', Guid='reyzlxtf', NameDictionary=DICTIONARY ([es-ES]='Ventas', es='Ventas'), AggregationFunction='Default', Items=(
-      [BUSINESS ITEM] (Name='Importe €', Format='C2', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES*LB_VENTAS.PVP)), Guid='IIOVUkSQ', NameDictionary=DICTIONARY ([es-ES]='Importe €', es='Importe €'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=()),
+      [BUSINESS ITEM] (Name='Importe €', Format='C2', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES*LB_VENTAS.PVP)), Guid='IIOVUkSQ', NameDictionary=DICTIONARY (es='Importe €', [es-ES]='Importe €'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=()),
       [BUSINESS ITEM] (Name='Unidades vendidas', Definition=EXPRESSION (sum(LB_VENTAS.UNIDADES)), Guid='nffLZeKW', NameDictionary=DICTIONARY ([es-ES]='Unidades vendidas', es='Unidades vendidas'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Int32', Items=()),
       [BUSINESS ITEM] (Name='Precio medio €', Format='C2', Definition=EXPRESSION (divide([Importe €|IIOVUkSQ],[Unidades vendidas|nffLZeKW])), Guid='NvtXgKVk', NameDictionary=DICTIONARY ([es-ES]='Precio medio €', es='Precio medio €'), AggregationFunction='Default', DataType=OBJECT_TYPE 'System.Decimal', Items=())
     ))
