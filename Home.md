@@ -13,7 +13,7 @@
 - [Filtros predefinidos](Filtros-predefinidos)
 - [Uso de tablas agregadas](Tablas-agregadas)
 - [Validar catálogo](Validar-catálogo)
-- Parámetros definidos en el catálogo
+- [Parámetros definidos en el catálogo](Parámetros-definidos-en-el-catálogo)
 - Catálogos multi-idioma
 - [Dimensiones geográficas](Dimensiones-geográficas)
 - Seguridad y permisos de acceso
