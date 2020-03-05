@@ -38,7 +38,7 @@
 - Editor de consultas
 - Propiedades documento
 - Propiedades informe
-- [Propiedades hoja](ana/Propiedades-de-hoja.md)
+- [Propiedades hoja](Propiedades-de-hoja.md)
 - Propiedades panel
 - Propiedades columna
 
