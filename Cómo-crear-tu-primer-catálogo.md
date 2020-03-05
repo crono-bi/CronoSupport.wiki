@@ -11,21 +11,13 @@ Es sencillo crear un catálogo siguiendo estos pasos:
 
 ### Crear la conexión
 
-Al hacer clic en "Crear nuevo catálogo" aparece el formulario de "Configurar conexión"
+Al hacer clic en "Crear nuevo catálogo" aparece el formulario de "Configurar conexión". 
 
-![Configurar conexión](images/configurar-conexion.png)
+Si la base de datos donde se encuentra tu información es **SQL Server**, simplemente completa la información de conexión (servidor, base de datos y usuario). Una vez completado el formulario pulsa el  botón "Verificar conexión" para confirmar que todos los datos con correctos.
 
+![Conexión](images/conexion.gif)
 
-
-Si la base de datos donde se encuentra tu información es **SQL Server**, simplemente completa la información de conexión (servidor, base de datos y usuario).
-
-También puedes configurar una conexión a cualquier otra base de datos desde el panel de conexión "Genérica".
-
-Una vez completado el formulario pulsa el  botón "Verificar conexión" para confirmar que todos los datos con correctos.
-
-![Conexión correcta](images/conexion-correcta.png)
-
-
+Vea el artículo sobre [Propiedades de conexión](Propiedades-de-conexión) para mayor información.
 
 ### Crear los diagramas 
 

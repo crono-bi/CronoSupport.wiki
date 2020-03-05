@@ -18,6 +18,7 @@
 - [Dimensiones geográficas](Dimensiones-geográficas)
 - [Seguridad y permisos de acceso](Seguridad-y-permisos-de-acceso)
 - [Propiedades de catálogo](Propiedades-de-catálogo)
+- [Propiedades de conexión](Propiedades-de-conexión)
 - [Propiedades de elemento de negocio](Propiedades-de-elemento-de-negocio)
 - [Propiedades de tabla](Propiedades-de-tabla)
 - [Propiedades de relación](Propiedades-de-relación)

@@ -36,7 +36,7 @@ Todo lo anterior es especialmente importante en instalaciones en local (o en la 
 
 En resumen: Las consideraciones de seguridad sobre la conexión son las mismas que se harían con cualquier otra herramienta de consulta, y deben seguirse las directrices que cada organización tenga establecidas. 
 
-Para mayor información, vea la documentación sobre "Propiedades de conexión"
+Para mayor información, vea la documentación sobre [Propiedades de conexión](Propiedades-de-conexión)
 
 ### Seguridad a nivel de fila
 
