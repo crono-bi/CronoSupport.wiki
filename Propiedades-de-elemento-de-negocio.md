@@ -72,6 +72,6 @@ Vea el artículo sobre [Catálogos multidioma](Catálogos-multidioma)
 
 ### Vista "Autorizaciones"
 
-Vea el artículo sobre "Seguridad y permisos de acceso"
+Vea el artículo sobre [Seguridad y permisos de acceso](Seguridad-y-permisos-de-acceso)
 
 ![image-20200303184322717](images/propiedades-elemento8.png)

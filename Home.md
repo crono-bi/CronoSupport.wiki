@@ -16,7 +16,7 @@
 - [Parámetros definidos en el catálogo](Parámetros-definidos-en-el-catálogo)
 - [Catálogos multidioma](Catálogos-multidioma)
 - [Dimensiones geográficas](Dimensiones-geográficas)
-- Seguridad y permisos de acceso
+- [Seguridad y permisos de acceso](Seguridad-y-permisos-de-acceso)
 - [Propiedades de catálogo](Propiedades-de-catálogo)
 - [Propiedades de elemento de negocio](Propiedades-de-elemento-de-negocio)
 - [Propiedades de tabla](Propiedades-de-tabla)
