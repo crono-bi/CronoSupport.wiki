@@ -39,7 +39,7 @@
 - Propiedades documento
 - Propiedades informe
 - [Propiedades hoja](Propiedades-de-hoja)
-- Propiedades panel
+- [Propiedades de panel](Propiedades-de-panel)
 - Propiedades columna
 
 ## Crono ETL
