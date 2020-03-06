@@ -38,8 +38,8 @@
 - Editor de consultas
 - Propiedades documento
 - Propiedades informe
-- [Propiedades hoja](Propiedades-de-hoja)
-- [Propiedades de panel](Propiedades-de-panel)
+- [Propiedades hoja](an/Propiedades-de-hoja)
+- [Propiedades de panel](an/Propiedades-de-panel)
 - Propiedades columna
 
 ## Crono ETL
